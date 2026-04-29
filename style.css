@@ -1,0 +1,141 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    line-height: 1.6;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #0b1c2c;
+    color: white;
+    padding: 15px 40px;
+}
+
+.navbar h1 {
+    margin: 0;
+}
+
+.navbar nav a {
+    color: white;
+    margin-left: 20px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.navbar nav a:hover {
+    color: orange;
+}
+
+/* Hero */
+.hero {
+    text-align: center;
+    padding: 120px 20px;
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+                url('https://via.placeholder.com/1200x600');
+    background-size: cover;
+    color: white;
+}
+
+.hero h2 {
+    font-size: 40px;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 25px;
+    background: orange;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: darkorange;
+}
+
+/* Services */
+.services {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.service {
+    display: inline-block;
+    margin: 15px;
+    padding: 25px;
+    width: 200px;
+    background: #f4f4f4;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.service:hover {
+    transform: translateY(-5px);
+    background: orange;
+    color: white;
+}
+
+/* Portfolio */
+.portfolio {
+    text-align: center;
+    padding: 60px 20px;
+    background: #fafafa;
+}
+
+.project {
+    display: inline-block;
+    width: 250px;
+    height: 180px;
+    margin: 15px;
+    background: #ddd;
+    border-radius: 8px;
+}
+
+/* Contact */
+.contact {
+    text-align: center;
+    padding: 60px 20px;
+    background: #0b1c2c;
+    color: white;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #000;
+    color: white;
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    .navbar {
+        flex-direction: column;
+    }
+
+    .service, .project {
+        display: block;
+        width: 80%;
+        margin: 10px auto;
+    }
+
+    .hero h2 {
+        font-size: 28px;
+    }
+}
+.whatsapp {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: green;
+    color: white;
+    padding: 15px;
+    border-radius: 50%;
+    text-decoration: none;
+    font-size: 20px;
+}
